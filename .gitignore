@@ -1,0 +1,31 @@
+# Android/Gradle generated
+.gradle/
+**/build/
+local.properties
+local.private.properties
+*.iml
+.idea/
+captures/
+*.log
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+!*.example
+secrets/
+keystore/
+
+# APK release artifacts (keep deliverables in reports, not git)
+*.apk
+*.aab
+
+# External reference checkout (tracked separately by origin+SHA)
+reference/
+
+keystore.properties
+local.signing.properties
